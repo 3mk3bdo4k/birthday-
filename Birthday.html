@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Basmala</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+background:linear-gradient(120deg,#ff9a9e,#fad0c4);
+color:white;
+overflow:hidden;
+}
+
+/* صفحة كلمة السر */
+
+#login{
+margin-top:150px;
+}
+
+input{
+padding:12px;
+font-size:18px;
+border-radius:8px;
+border:none;
+}
+
+button{
+padding:12px 20px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* صفحة العيد ميلاد */
+
+#birthday{
+display:none;
+padding-top:80px;
+}
+
+/* البلالين */
+
+.balloon{
+position:absolute;
+bottom:-150px;
+width:60px;
+height:80px;
+background:red;
+border-radius:50%;
+animation:float 8s infinite;
+}
+
+.balloon:nth-child(1){left:10%;background:#ff4d6d;animation-duration:7s;}
+.balloon:nth-child(2){left:30%;background:#ffd166;animation-duration:9s;}
+.balloon:nth-child(3){left:50%;background:#06d6a0;animation-duration:8s;}
+.balloon:nth-child(4){left:70%;background:#118ab2;animation-duration:10s;}
+.balloon:nth-child(5){left:90%;background:#ef476f;animation-duration:7s;}
+
+@keyframes float{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120vh);}
+}
+
+p{
+width:70%;
+margin:auto;
+font-size:22px;
+line-height:1.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- صفحة كلمة السر -->
+
+<div id="login">
+
+<h2>🔐 Enter the Secret Password</h2>
+
+<input type="password" id="pass" placeholder="Password">
+<br><br>
+
+<button onclick="check()">Enter</button>
+
+</div>
+
+
+<!-- صفحة عيد الميلاد -->
+
+<div id="birthday">
+
+<h1>🎉 Happy Birthday Basmala 🎂</h1>
+
+<p>
+
+Dear Basmala,<br><br>
+🎉 Happy Birthday Basmala 🎉
+كل سنة وأنتِ طيبة يا بسملة، أو زي ما بحب أناديك… بسبوستي ✨
+النهارده مش يوم عادي، ده يوم مميز لأنه اليوم اللي اتولدت فيه واحدة من أطيب وألطف الشخصيات اللي عرفتها. وجودك في حياة الناس اللي حواليك بيخلّي الدنيا أهدى وأجمل شوية، وضحكتك دايمًا بتسيب أثر حلو في القلوب.
+حبيت أعمل لك الرسالة دي عشان أقول لك إنك صديقة غالية، وربنا يديم صداقتنا دايمًا على خير. أتمنى لك سنة جديدة مليانة نجاحات، وأحلام تتحقق، وأيام حلوة كتير تفرحي بيها.
+يارب كل يوم في حياتك يكون فيه سبب يخليك تبتسمي، وكل خطوة تاخديها تقربك أكتر من اللي نفسك فيه.
+خلي دايمًا عندك نفس القلب الطيب والروح الجميلة اللي بتميزك، لأن ده اللي بيخلي الناس تحبك وتحترمك. وأتمنى إن السنة الجاية تكون مليانة لحظات حلوة وذكريات جميلة تفضلي فاكرةها دايمًا.
+كل سنة وأنتِ بخير يا بسملة، وكل سنة وأنتِ أجمل وألطف بسبوستي 🎂✨
+وإن شاء الله تكون سنة مليانة سعادة ونجاح وفرح ليكِ.
+
+<br><br>
+
+Best wishes to my dear friend **Basbosti** 💙
+
+</p>
+
+</div>
+
+
+<!-- البلالين -->
+
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+
+
+<!-- موسيقى -->
+
+<audio id="music" loop>
+<source src="https://www2.cs.uic.edu/~i101/SoundFiles/HappyBirthday.mid">
+</audio>
+
+
+<script>
+
+function check(){
+
+var password=document.getElementById("pass").value;
+
+if(password=="basbosti"){
+
+document.getElementById("login").style.display="none";
+document.getElementById("birthday").style.display="block";
+
+document.getElementById("music").play();
+
+}
+
+else{
+
+alert("Wrong Password!");
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
